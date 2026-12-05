@@ -1,0 +1,1702 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EYad Agency | Social Media Growth Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-page: #f4f6fc;
+        --text-main: #181c32;
+        --text-muted: #5e6278;
+        --gradient-hero: linear-gradient(
+          95deg,
+          #4338ca 0%,
+          #2563eb 52%,
+          #0284c7 100%
+        );
+        --gradient-btn: linear-gradient(
+          90deg,
+          #4338ca 0%,
+          #1d4ed8 55%,
+          #0369a1 100%
+        );
+        --radius-card: 22px;
+        --shadow-card: 0 14px 35px rgba(24, 28, 50, 0.06);
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family:
+          "Plus Jakarta Sans",
+          -apple-system,
+          BlinkMacSystemFont,
+          sans-serif;
+        background-color: var(--bg-page);
+        color: var(--text-main);
+        line-height: 1.5;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      /* ================= CLEAN HEADER ================= */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background: #ffffff;
+        border-bottom: 1px solid rgba(226, 232, 240, 0.9);
+        box-shadow: 0 2px 16px rgba(15, 23, 42, 0.03);
+      }
+
+      .header-container {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 12px 16px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 11px;
+        text-decoration: none;
+      }
+
+      .brand-logo-box {
+        width: 44px;
+        height: 44px;
+        border-radius: 14px;
+        background: linear-gradient(
+          135deg,
+          #4338ca 0%,
+          #2563eb 55%,
+          #06b6d4 100%
+        );
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow:
+          0 8px 18px rgba(37, 99, 235, 0.24),
+          inset 0 1px 1px rgba(255, 255, 255, 0.45);
+        flex-shrink: 0;
+      }
+
+      .brand-text-wrap {
+        display: inline-flex;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .brand-wordmark {
+        font-family: "Outfit", sans-serif;
+        display: inline-flex;
+        align-items: baseline;
+        gap: 6px;
+        font-size: 1.42rem;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+        line-height: 1.05;
+      }
+
+      .brand-wordmark .eyad {
+        font-weight: 900;
+        background: linear-gradient(135deg, #312e81 0%, #2563eb 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .brand-wordmark .agency {
+        font-weight: 800;
+        color: #0284c7;
+      }
+
+      .brand-underline {
+        width: 100%;
+        height: 3px;
+        margin-top: 4px;
+        border-radius: 999px;
+        background: linear-gradient(
+          90deg,
+          #4338ca 0%,
+          #2563eb 55%,
+          #06b6d4 100%
+        );
+      }
+
+      .powered-pill {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 7px 14px;
+        border-radius: 999px;
+        background: #f5f7ff;
+        border: 1px solid #dbe4ff;
+        box-shadow: 0 2px 10px rgba(79, 70, 229, 0.05);
+        font-size: 0.68rem;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: #475569;
+        white-space: nowrap;
+        margin-left: auto;
+      }
+
+      .powered-pill .p-dot-left {
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: #9333ea;
+        flex-shrink: 0;
+      }
+
+      .powered-pill .p-dot-right {
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: #7c3aed;
+        flex-shrink: 0;
+      }
+
+      .powered-pill .p-author {
+        background: linear-gradient(90deg, #4338ca 0%, #0284c7 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-weight: 800;
+      }
+
+      @media (min-width: 768px) {
+        .header-container {
+          padding: 15px 28px;
+        }
+
+        .brand-logo-box {
+          width: 48px;
+          height: 48px;
+          border-radius: 15px;
+        }
+
+        .brand-wordmark {
+          font-size: 1.68rem;
+        }
+
+        .powered-pill {
+          padding: 9px 22px;
+          font-size: 0.78rem;
+          gap: 10px;
+        }
+
+        .powered-pill .p-dot-left,
+        .powered-pill .p-dot-right {
+          width: 7px;
+          height: 7px;
+        }
+      }
+
+      /* ================= HERO / ABOUT BANNER ================= */
+      .hero-banner {
+        background: var(--gradient-hero);
+        color: #ffffff;
+        position: relative;
+        overflow: hidden;
+        padding: 46px 18px;
+        text-align: center;
+      }
+
+      @media (min-width: 768px) {
+        .hero-banner {
+          padding: 68px 24px;
+        }
+      }
+
+      .hero-decor {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        opacity: 0.16;
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 2;
+        max-width: 880px;
+        margin: 0 auto;
+      }
+
+      .hero-heading {
+        font-family: "Outfit", sans-serif;
+        font-size: 1.65rem;
+        font-weight: 800;
+        line-height: 1.35;
+        letter-spacing: -0.02em;
+        margin-bottom: 16px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+      }
+
+      @media (min-width: 768px) {
+        .hero-heading {
+          font-size: 2.55rem;
+          margin-bottom: 20px;
+        }
+      }
+
+      .hero-highlight-box {
+        display: inline-block;
+        padding: 4px 16px 6px;
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.14);
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        box-shadow: 0 8px 20px rgba(15, 23, 42, 0.12);
+      }
+
+      .hero-highlight-box::after {
+        content: "";
+        display: block;
+        height: 3px;
+        width: 76%;
+        margin: 3px auto 0;
+        border-radius: 4px;
+        background: linear-gradient(90deg, #f472b6 0%, #38bdf8 100%);
+      }
+
+      .hero-description {
+        font-size: 0.94rem;
+        line-height: 1.65;
+        color: rgba(255, 255, 255, 0.92);
+        max-width: 650px;
+        margin: 0 auto;
+        font-weight: 400;
+      }
+
+      @media (min-width: 768px) {
+        .hero-description {
+          font-size: 1.08rem;
+        }
+      }
+
+      /* ================= SERVICES SECTION ================= */
+      .services-section {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 40px 16px 68px;
+      }
+
+      .section-title {
+        text-align: center;
+        font-family: "Outfit", sans-serif;
+        font-size: 1.75rem;
+        font-weight: 800;
+        color: #1e2235;
+        letter-spacing: -0.02em;
+        margin-bottom: 28px;
+      }
+
+      @media (min-width: 768px) {
+        .services-section {
+          padding: 54px 24px 84px;
+        }
+
+        .section-title {
+          font-size: 2.25rem;
+          margin-bottom: 38px;
+        }
+      }
+
+      .packages-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      @media (min-width: 860px) {
+        .packages-grid {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 32px;
+        }
+      }
+
+      .package-card {
+        border-radius: var(--radius-card);
+        padding: 24px 18px;
+        box-shadow: var(--shadow-card);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        border: 1px solid rgba(255, 255, 255, 0.95);
+      }
+
+      @media (min-width: 480px) {
+        .package-card {
+          padding: 30px 26px;
+        }
+      }
+
+      .card-tiktok {
+        background: linear-gradient(
+          160deg,
+          #ebf9fc 0%,
+          #f7f9ff 45%,
+          #f3f0ff 100%
+        );
+        border-color: #dbeafe;
+      }
+
+      .card-instagram {
+        background: linear-gradient(
+          160deg,
+          #fdf2f8 0%,
+          #f8f7ff 45%,
+          #ffedd5 100%
+        );
+        border-color: #fce7f3;
+      }
+
+      .card-header {
+        text-align: center;
+        margin-bottom: 22px;
+      }
+
+      .card-title-row {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        margin-bottom: 8px;
+        flex-wrap: wrap;
+      }
+
+      .platform-badge {
+        width: 34px;
+        height: 34px;
+        border-radius: 9px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        flex-shrink: 0;
+      }
+
+      .badge-tiktok {
+        background: #0f172a;
+      }
+
+      .badge-instagram {
+        background: radial-gradient(
+          circle at 30% 107%,
+          #fdf497 0%,
+          #fdf497 5%,
+          #fd5949 45%,
+          #d6249f 60%,
+          #285aeb 90%
+        );
+      }
+
+      .card-title {
+        font-size: 1.25rem;
+        font-weight: 800;
+        color: #4338ca;
+      }
+
+      @media (min-width: 480px) {
+        .card-title {
+          font-size: 1.4rem;
+        }
+      }
+
+      .card-subtitle {
+        font-size: 0.85rem;
+        color: var(--text-muted);
+        font-weight: 500;
+      }
+
+      .service-list {
+        list-style: none;
+        margin-bottom: 24px;
+      }
+
+      .service-item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 14px 4px;
+        border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+      }
+
+      .service-item:last-child {
+        border-bottom: none;
+      }
+
+      .service-name {
+        font-size: 0.94rem;
+        font-weight: 600;
+        color: #2b3445;
+        line-height: 1.35;
+      }
+
+      .service-meta {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        flex-shrink: 0;
+      }
+
+      .service-price {
+        font-size: 0.92rem;
+        font-weight: 800;
+        color: #3730a3;
+        white-space: nowrap;
+      }
+
+      .order-mini-btn {
+        border: none;
+        background: #e0e7ff;
+        color: #4338ca;
+        font-family: inherit;
+        font-size: 0.82rem;
+        font-weight: 700;
+        padding: 7px 16px;
+        border-radius: 999px;
+        cursor: pointer;
+        transition: all 0.2s ease;
+      }
+
+      .order-mini-btn:hover,
+      .order-mini-btn:active {
+        background: #4338ca;
+        color: #ffffff;
+      }
+
+      .select-pkg-btn {
+        width: 100%;
+        border: none;
+        border-radius: 999px;
+        padding: 15px 20px;
+        background: var(--gradient-btn);
+        color: #ffffff;
+        font-family: inherit;
+        font-size: 0.95rem;
+        font-weight: 700;
+        cursor: pointer;
+        box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+        transition:
+          transform 0.2s ease,
+          box-shadow 0.2s ease;
+      }
+
+      .select-pkg-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 24px rgba(37, 99, 235, 0.34);
+      }
+
+      /* ================= ORDER MODAL ================= */
+      .modal-backdrop {
+        position: fixed;
+        inset: 0;
+        background: rgba(15, 23, 42, 0.55);
+        backdrop-filter: blur(4px);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        padding: 16px;
+        z-index: 999;
+      }
+
+      .modal-backdrop.active {
+        display: flex;
+      }
+
+      .modal-box {
+        position: relative;
+        overflow: hidden;
+        background: linear-gradient(180deg, #ffffff 0%, #f8faff 100%);
+        width: 100%;
+        max-width: 450px;
+        border-radius: 22px;
+        padding: 24px 22px 26px;
+        box-shadow: 0 24px 50px rgba(15, 23, 42, 0.24);
+        animation: popIn 0.2s ease;
+      }
+
+      .modal-social-bg {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        z-index: 0;
+        opacity: 0.06;
+        color: #4338ca;
+      }
+
+      .modal-content-layer {
+        position: relative;
+        z-index: 2;
+      }
+
+      @keyframes popIn {
+        from {
+          opacity: 0;
+          transform: scale(0.95);
+        }
+        to {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+
+      .modal-top-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        margin-bottom: 18px;
+        padding-bottom: 12px;
+        border-bottom: 1px solid #f1f5f9;
+      }
+
+      .modal-service-badge {
+        font-size: 0.92rem;
+        font-weight: 900;
+        color: #1d4ed8;
+        background: #e0e7ff;
+        border: 1px solid #c7d2fe;
+        padding: 6px 14px;
+        border-radius: 999px;
+        letter-spacing: -0.01em;
+      }
+
+      .close-btn {
+        background: #f1f5f9;
+        border: none;
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        font-size: 1.2rem;
+        line-height: 1;
+        cursor: pointer;
+        color: #475569;
+        flex-shrink: 0;
+        transition: background 0.2s ease;
+      }
+
+      .close-btn:hover {
+        background: #e2e8f0;
+      }
+
+      .form-group {
+        margin-bottom: 16px;
+      }
+
+      .package-select-group {
+        display: none;
+      }
+
+      .package-select-group.visible {
+        display: block;
+      }
+
+      .form-label-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        margin-bottom: 8px;
+      }
+
+      .form-label {
+        display: block;
+        font-size: 0.92rem;
+        font-weight: 700;
+        color: #1e2235;
+        margin-bottom: 8px;
+      }
+
+      .package-select-group .form-label,
+      .form-label-row .form-label {
+        margin-bottom: 0;
+      }
+
+      .package-select-group .form-label {
+        display: block;
+        margin-bottom: 8px;
+      }
+
+      .min-tag {
+        font-size: 0.78rem;
+        font-weight: 700;
+        color: #4f46e5;
+        background: #eef2ff;
+        padding: 2px 9px;
+        border-radius: 999px;
+      }
+
+      .form-input {
+        width: 100%;
+        padding: 13px 15px;
+        border-radius: 12px;
+        border: 1.5px solid #cbd5e1;
+        background: rgba(255, 255, 255, 0.94);
+        font-family: inherit;
+        font-size: 0.94rem;
+        color: #1e2235;
+        outline: none;
+        transition:
+          border-color 0.2s ease,
+          box-shadow 0.2s ease;
+      }
+
+      .form-input::placeholder {
+        color: #94a3b8;
+      }
+
+      .form-input:focus {
+        border-color: #4f46e5;
+        box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+      }
+
+      .form-input.input-error {
+        border-color: #ef4444;
+        background: #fef2f2;
+        box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.14);
+      }
+
+      .field-error-msg {
+        display: none;
+        color: #dc2626;
+        font-size: 0.8rem;
+        font-weight: 700;
+        margin-top: 6px;
+      }
+
+      .field-error-msg.visible {
+        display: block;
+      }
+
+      .estimated-box {
+        background: #f1f5f9;
+        border-radius: 12px;
+        padding: 15px 18px;
+        margin: 18px 0 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .estimated-label {
+        font-size: 0.98rem;
+        font-weight: 800;
+        color: #4f46e5;
+      }
+
+      .estimated-value {
+        font-size: 1.02rem;
+        font-weight: 800;
+        color: #4f46e5;
+      }
+
+      .modal-actions {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .confirm-order-btn {
+        width: 100%;
+        border: none;
+        border-radius: 999px;
+        padding: 15px 20px;
+        background: var(--gradient-btn);
+        color: #ffffff;
+        font-family: inherit;
+        font-size: 0.98rem;
+        font-weight: 700;
+        cursor: pointer;
+        box-shadow: 0 10px 22px rgba(37, 99, 235, 0.28);
+        transition:
+          transform 0.2s ease,
+          box-shadow 0.2s ease;
+      }
+
+      .confirm-order-btn:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 12px 26px rgba(37, 99, 235, 0.36);
+      }
+
+      .copy-invoice-btn {
+        width: 100%;
+        border: 1.5px solid #cbd5e1;
+        border-radius: 999px;
+        padding: 12px 18px;
+        background: #ffffff;
+        color: #334155;
+        font-family: inherit;
+        font-size: 0.88rem;
+        font-weight: 700;
+        cursor: pointer;
+        transition:
+          background 0.2s ease,
+          border-color 0.2s ease,
+          color 0.2s ease;
+      }
+
+      .copy-invoice-btn:hover {
+        background: #f8fafc;
+        border-color: #94a3b8;
+        color: #0f172a;
+      }
+
+      .copy-feedback {
+        display: none;
+        text-align: center;
+        font-size: 0.82rem;
+        font-weight: 700;
+        color: #059669;
+        margin-top: 2px;
+      }
+
+      .copy-feedback.visible {
+        display: block;
+      }
+
+      .site-footer {
+        text-align: center;
+        padding: 24px 16px;
+        font-size: 0.84rem;
+        color: #64748b;
+        border-top: 1px solid #e2e8f0;
+        background: #ffffff;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ================= HEADER ================= -->
+    <header class="site-header" id="home">
+      <div class="header-container">
+        <a href="#home" class="brand" aria-label="EYad Agency Home">
+          <div class="brand-logo-box">
+            <svg
+              width="28"
+              height="28"
+              viewBox="0 0 36 36"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M7 26L14.5 18.5L19.5 23.5L29 11"
+                stroke="white"
+                stroke-width="3.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M20.5 11H29V19.5"
+                stroke="#67E8F9"
+                stroke-width="3.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+          <div class="brand-text-wrap">
+            <div class="brand-wordmark">
+              <span class="eyad">EYad</span>
+              <span class="agency">Agency</span>
+            </div>
+            <span class="brand-underline"></span>
+          </div>
+        </a>
+
+        <div class="powered-pill">
+          <span class="p-dot-left"></span>
+          <span>POWERED BY <span class="p-author">EYAD ABDELNASER</span></span>
+          <span class="p-dot-right"></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= HERO / ABOUT SECTION ================= -->
+    <section class="hero-banner">
+      <svg
+        class="hero-decor"
+        width="100%"
+        height="100%"
+        viewBox="0 0 1200 280"
+        preserveAspectRatio="xMidYMid slice"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="170"
+          cy="70"
+          r="85"
+          stroke="white"
+          stroke-width="1.5"
+          stroke-dasharray="5 6"
+        />
+        <path
+          d="M170 55C163 45 148 48 148 61C148 73 170 86 170 86C170 86 192 73 192 61C192 48 177 45 170 55Z"
+          stroke="white"
+          stroke-width="2"
+        />
+        <path
+          d="M315 45L319 57L331 61L319 65L315 77L311 65L299 61L311 57L315 45Z"
+          fill="white"
+        />
+        <path
+          d="M885 32L888 41L897 44L888 47L885 56L882 47L873 44L882 41L885 32Z"
+          fill="white"
+        />
+        <circle cx="1030" cy="100" r="6" stroke="white" stroke-width="2" />
+        <circle cx="1005" cy="120" r="6" stroke="white" stroke-width="2" />
+        <circle cx="1030" cy="140" r="6" stroke="white" stroke-width="2" />
+        <line
+          x1="1010"
+          y1="116"
+          x2="1025"
+          y2="104"
+          stroke="white"
+          stroke-width="2"
+        />
+        <line
+          x1="1010"
+          y1="124"
+          x2="1025"
+          y2="136"
+          stroke="white"
+          stroke-width="2"
+        />
+        <circle
+          cx="1050"
+          cy="260"
+          r="95"
+          stroke="white"
+          stroke-width="1.5"
+          stroke-dasharray="5 6"
+        />
+      </svg>
+
+      <div class="hero-content">
+        <h1 class="hero-heading">
+          <span>Elevate Your Digital Presence with</span>
+          <span class="hero-highlight-box">EYad Agency</span>
+        </h1>
+        <p class="hero-description">
+          We provide fast, reliable, and high-retention solutions to boost
+          engagement, increase views, and grow your social media presence.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= FEATURED SERVICES ================= -->
+    <main class="services-section" id="services">
+      <h2 class="section-title">Our Featured Services</h2>
+
+      <div class="packages-grid">
+        <!-- TikTok Growth Package -->
+        <article class="package-card card-tiktok">
+          <div>
+            <div class="card-header">
+              <div class="card-title-row">
+                <span class="platform-badge badge-tiktok" aria-hidden="true">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"
+                    />
+                  </svg>
+                </span>
+                <h3 class="card-title">TikTok Growth Package</h3>
+              </div>
+              <p class="card-subtitle">
+                High-quality TikTok services, resistant to drops.
+              </p>
+            </div>
+
+            <ul class="service-list">
+              <li class="service-item">
+                <span class="service-name">1,000 Views</span>
+                <div class="service-meta">
+                  <span class="service-price">15 EGP</span>
+                  <button
+                    type="button"
+                    class="order-mini-btn"
+                    onclick="openOrderModal('TikTok Views', 15, 'tiktok')"
+                  >
+                    Order
+                  </button>
+                </div>
+              </li>
+              <li class="service-item">
+                <span class="service-name">1,000 Likes</span>
+                <div class="service-meta">
+                  <span class="service-price">78 EGP</span>
+                  <button
+                    type="button"
+                    class="order-mini-btn"
+                    onclick="openOrderModal('TikTok Likes', 78, 'tiktok')"
+                  >
+                    Order
+                  </button>
+                </div>
+              </li>
+              <li class="service-item">
+                <span class="service-name">1,000 Saves</span>
+                <div class="service-meta">
+                  <span class="service-price">10 EGP</span>
+                  <button
+                    type="button"
+                    class="order-mini-btn"
+                    onclick="openOrderModal('TikTok Saves', 10, 'tiktok')"
+                  >
+                    Order
+                  </button>
+                </div>
+              </li>
+              <li class="service-item">
+                <span class="service-name">1,000 Shares</span>
+                <div class="service-meta">
+                  <span class="service-price">17 EGP</span>
+                  <button
+                    type="button"
+                    class="order-mini-btn"
+                    onclick="openOrderModal('TikTok Shares', 17, 'tiktok')"
+                  >
+                    Order
+                  </button>
+                </div>
+              </li>
+              <li class="service-item">
+                <span class="service-name">1,000 Foreign<br />Followers</span>
+                <div class="service-meta">
+                  <span class="service-price">165 EGP</span>
+                  <button
+                    type="button"
+                    class="order-mini-btn"
+                    onclick="
+                      openOrderModal('TikTok Foreign Followers', 165, 'tiktok')
+                    "
+                  >
+                    Order
+                  </button>
+                </div>
+              </li>
+              <li class="service-item">
+                <span class="service-name">1,000 Egyptian<br />Followers</span>
+                <div class="service-meta">
+                  <span class="service-price">420 EGP</span>
+                  <button
+                    type="button"
+                    class="order-mini-btn"
+                    onclick="
+                      openOrderModal('TikTok Egyptian Followers', 420, 'tiktok')
+                    "
+                  >
+                    Order
+                  </button>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <button
+            type="button"
+            class="select-pkg-btn"
+            onclick="openPackageSelectorModal('tiktok')"
+          >
+            Select TikTok Service
+          </button>
+        </article>
+
+        <!-- Instagram Growth Package -->
+        <article class="package-card card-instagram">
+          <div>
+            <div class="card-header">
+              <div class="card-title-row">
+                <span class="platform-badge badge-instagram" aria-hidden="true">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect
+                      x="2"
+                      y="2"
+                      width="20"
+                      height="20"
+                      rx="5"
+                      ry="5"
+                    ></rect>
+                    <path
+                      d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                    ></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                </span>
+                <h3 class="card-title">Instagram Growth Package</h3>
+              </div>
+              <p class="card-subtitle">
+                High-quality Instagram services, resistant to drops.
+              </p>
+            </div>
+
+            <ul class="service-list">
+              <li class="service-item">
+                <span class="service-name">1,000 Views</span>
+                <div class="service-meta">
+                  <span class="service-price">15 EGP</span>
+                  <button
+                    type="button"
+                    class="order-mini-btn"
+                    onclick="openOrderModal('Instagram Views', 15, 'instagram')"
+                  >
+                    Order
+                  </button>
+                </div>
+              </li>
+              <li class="service-item">
+                <span class="service-name">1,000 Likes</span>
+                <div class="service-meta">
+                  <span class="service-price">20 EGP</span>
+                  <button
+                    type="button"
+                    class="order-mini-btn"
+                    onclick="openOrderModal('Instagram Likes', 20, 'instagram')"
+                  >
+                    Order
+                  </button>
+                </div>
+              </li>
+              <li class="service-item">
+                <span class="service-name">1,000 Saves</span>
+                <div class="service-meta">
+                  <span class="service-price">18 EGP</span>
+                  <button
+                    type="button"
+                    class="order-mini-btn"
+                    onclick="openOrderModal('Instagram Saves', 18, 'instagram')"
+                  >
+                    Order
+                  </button>
+                </div>
+              </li>
+              <li class="service-item">
+                <span class="service-name">1,000 Story Views</span>
+                <div class="service-meta">
+                  <span class="service-price">10 EGP</span>
+                  <button
+                    type="button"
+                    class="order-mini-btn"
+                    onclick="
+                      openOrderModal('Instagram Story Views', 10, 'instagram')
+                    "
+                  >
+                    Order
+                  </button>
+                </div>
+              </li>
+              <li class="service-item">
+                <span class="service-name">1,000 Reposts</span>
+                <div class="service-meta">
+                  <span class="service-price">13 EGP</span>
+                  <button
+                    type="button"
+                    class="order-mini-btn"
+                    onclick="
+                      openOrderModal('Instagram Reposts', 13, 'instagram')
+                    "
+                  >
+                    Order
+                  </button>
+                </div>
+              </li>
+              <li class="service-item">
+                <span class="service-name">1,000 Egyptian<br />Followers</span>
+                <div class="service-meta">
+                  <span class="service-price">600 EGP</span>
+                  <button
+                    type="button"
+                    class="order-mini-btn"
+                    onclick="
+                      openOrderModal(
+                        'Instagram Egyptian Followers',
+                        600,
+                        'instagram',
+                      )
+                    "
+                  >
+                    Order
+                  </button>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <button
+            type="button"
+            class="select-pkg-btn"
+            onclick="openPackageSelectorModal('instagram')"
+          >
+            Select Instagram Service
+          </button>
+        </article>
+      </div>
+    </main>
+
+    <!-- ================= ORDER MODAL ================= -->
+    <div
+      class="modal-backdrop"
+      id="orderModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="selectedServiceTitle"
+      onclick="closeModalOnBackdrop(event)"
+    >
+      <div class="modal-box">
+        <svg
+          class="modal-social-bg"
+          width="100%"
+          height="100%"
+          viewBox="0 0 450 540"
+          preserveAspectRatio="xMidYMid slice"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M370 95C362 83 345 86 345 100C345 114 370 130 370 130C370 130 395 114 395 100C395 86 378 83 370 95Z"
+            stroke="currentColor"
+            stroke-width="2.4"
+          />
+          <path
+            d="M42 230H80C83.3 230 86 232.7 86 236V258C86 261.3 83.3 264 80 264H54L43 273V264H42C38.7 264 36 261.3 36 258V236C36 232.7 38.7 230 42 230Z"
+            stroke="currentColor"
+            stroke-width="2.4"
+          />
+          <circle
+            cx="395"
+            cy="310"
+            r="6"
+            stroke="currentColor"
+            stroke-width="2.4"
+          />
+          <circle
+            cx="371"
+            cy="326"
+            r="6"
+            stroke="currentColor"
+            stroke-width="2.4"
+          />
+          <circle
+            cx="395"
+            cy="342"
+            r="6"
+            stroke="currentColor"
+            stroke-width="2.4"
+          />
+          <line
+            x1="376"
+            y1="322"
+            x2="390"
+            y2="313"
+            stroke="currentColor"
+            stroke-width="2.2"
+          />
+          <line
+            x1="376"
+            y1="330"
+            x2="390"
+            y2="339"
+            stroke="currentColor"
+            stroke-width="2.2"
+          />
+          <path
+            d="M68 430C61 420 47 422 47 434C47 446 68 459 68 459C68 459 89 446 89 434C89 422 75 420 68 430Z"
+            stroke="currentColor"
+            stroke-width="2.2"
+          />
+        </svg>
+
+        <div class="modal-content-layer">
+          <div class="modal-top-bar">
+            <span class="modal-service-badge" id="selectedServiceTitle"
+              >Select your service</span
+            >
+            <button
+              type="button"
+              class="close-btn"
+              onclick="closeOrderModal()"
+              aria-label="Close"
+            >
+              &times;
+            </button>
+          </div>
+
+          <form id="orderForm" novalidate onsubmit="submitOrder(event)">
+            <!-- يظهر فقط عند الضغط على زر Select ... Service أسفل الباكدج -->
+            <div
+              class="form-group package-select-group"
+              id="packageSelectGroup"
+            >
+              <label class="form-label" for="packageServiceSelect"
+                >Choose Service:</label
+              >
+              <select
+                class="form-input"
+                id="packageServiceSelect"
+                onchange="handlePackageServiceChange()"
+              ></select>
+              <p class="field-error-msg" id="serviceErrorMsg">
+                Please select a service from the list.
+              </p>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="accountUrl"
+                >Account or Post URL:</label
+              >
+              <input
+                class="form-input"
+                type="url"
+                id="accountUrl"
+                placeholder="https://www.tiktok.com/..."
+                oninput="handleUrlChange()"
+                required
+              />
+              <p class="field-error-msg" id="urlErrorMsg">
+                Invalid URL — please enter a valid TikTok link only.
+              </p>
+            </div>
+
+            <div class="form-group">
+              <div class="form-label-row">
+                <label class="form-label" for="orderQuantity">Quantity:</label>
+                <span class="min-tag">Minimum 200</span>
+              </div>
+              <input
+                class="form-input"
+                type="number"
+                id="orderQuantity"
+                value="200"
+                min="200"
+                oninput="handleQuantityChange()"
+                required
+              />
+              <p class="field-error-msg" id="qtyErrorMsg">
+                Invalid quantity — minimum allowed is 200.
+              </p>
+            </div>
+
+            <div class="estimated-box">
+              <span class="estimated-label">Estimated Total:</span>
+              <span class="estimated-value" id="estimatedTotal">0.00 EGP</span>
+            </div>
+
+            <div class="modal-actions">
+              <button type="submit" class="confirm-order-btn">
+                Confirm Order via WhatsApp
+              </button>
+              <button
+                type="button"
+                class="copy-invoice-btn"
+                onclick="copyInvoiceDetails()"
+              >
+                Copy Order Details
+              </button>
+              <p class="copy-feedback" id="copyFeedback">
+                Order details copied to clipboard!
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      &copy; 2026 <strong>EYad Agency</strong>. All rights reserved.
+    </footer>
+
+    <script>
+      const MIN_QTY = 200;
+      const PACKAGE_SERVICES = {
+        tiktok: [
+          { name: "TikTok Views", label: "1,000 Views", pricePer1000: 15 },
+          { name: "TikTok Likes", label: "1,000 Likes", pricePer1000: 78 },
+          { name: "TikTok Saves", label: "1,000 Saves", pricePer1000: 10 },
+          { name: "TikTok Shares", label: "1,000 Shares", pricePer1000: 17 },
+          {
+            name: "TikTok Foreign Followers",
+            label: "1,000 Foreign Followers",
+            pricePer1000: 165,
+          },
+          {
+            name: "TikTok Egyptian Followers",
+            label: "1,000 Egyptian Followers",
+            pricePer1000: 420,
+          },
+        ],
+        instagram: [
+          {
+            name: "Instagram Views",
+            label: "1,000 Views",
+            pricePer1000: 15,
+          },
+          {
+            name: "Instagram Likes",
+            label: "1,000 Likes",
+            pricePer1000: 20,
+          },
+          {
+            name: "Instagram Saves",
+            label: "1,000 Saves",
+            pricePer1000: 18,
+          },
+          {
+            name: "Instagram Story Views",
+            label: "1,000 Story Views",
+            pricePer1000: 10,
+          },
+          {
+            name: "Instagram Reposts",
+            label: "1,000 Reposts",
+            pricePer1000: 13,
+          },
+          {
+            name: "Instagram Egyptian Followers",
+            label: "1,000 Egyptian Followers",
+            pricePer1000: 600,
+          },
+        ],
+      };
+
+      const modal = document.getElementById("orderModal");
+      const serviceTitleEl = document.getElementById("selectedServiceTitle");
+      const packageSelectGroup = document.getElementById("packageSelectGroup");
+      const packageServiceSelect = document.getElementById(
+        "packageServiceSelect",
+      );
+      const serviceErrorMsg = document.getElementById("serviceErrorMsg");
+      const quantityInput = document.getElementById("orderQuantity");
+      const qtyErrorMsg = document.getElementById("qtyErrorMsg");
+      const estimatedTotalEl = document.getElementById("estimatedTotal");
+      const urlInput = document.getElementById("accountUrl");
+      const urlErrorMsg = document.getElementById("urlErrorMsg");
+      const copyFeedbackEl = document.getElementById("copyFeedback");
+
+      let isPackageSelectorMode = false;
+      let isServiceSelected = false;
+      let currentPricePer1000 = 0;
+      let currentServiceName = "Select your service";
+      let currentPlatform = "tiktok";
+      let copyTimeout = null;
+
+      function getPlatformErrorMessage(platform) {
+        return platform === "tiktok"
+          ? "Invalid URL — please enter a TikTok link only."
+          : "Invalid URL — please enter an Instagram link only.";
+      }
+
+      function clearServiceError() {
+        packageServiceSelect.classList.remove("input-error");
+        serviceErrorMsg.classList.remove("visible");
+      }
+
+      function showServiceError() {
+        packageServiceSelect.classList.add("input-error");
+        serviceErrorMsg.classList.add("visible");
+      }
+
+      function prepareModalBase(
+        serviceName,
+        pricePer1000,
+        platform,
+        hasService,
+      ) {
+        currentServiceName = serviceName;
+        currentPricePer1000 = pricePer1000;
+        currentPlatform = platform;
+        isServiceSelected = hasService;
+
+        serviceTitleEl.textContent = serviceName;
+        urlInput.placeholder =
+          platform === "tiktok"
+            ? "https://www.tiktok.com/..."
+            : "https://www.instagram.com/...";
+        urlErrorMsg.textContent = getPlatformErrorMessage(platform);
+
+        quantityInput.value = MIN_QTY;
+        urlInput.value = "";
+        clearServiceError();
+        clearUrlError();
+        clearQtyError();
+        copyFeedbackEl.classList.remove("visible");
+        updateEstimatedTotal();
+        modal.classList.add("active");
+        setTimeout(() => {
+          if (isPackageSelectorMode) {
+            packageServiceSelect.focus();
+          } else {
+            urlInput.focus();
+          }
+        }, 50);
+      }
+
+      function openOrderModal(serviceName, pricePer1000, platform = "tiktok") {
+        isPackageSelectorMode = false;
+        packageSelectGroup.classList.remove("visible");
+        packageServiceSelect.innerHTML = "";
+        prepareModalBase(serviceName, pricePer1000, platform, true);
+      }
+
+      function openPackageSelectorModal(platform = "tiktok") {
+        const services = PACKAGE_SERVICES[platform] || PACKAGE_SERVICES.tiktok;
+        isPackageSelectorMode = true;
+        packageServiceSelect.innerHTML = "";
+
+        const placeholderOption = document.createElement("option");
+        placeholderOption.value = "";
+        placeholderOption.textContent = "Select your service";
+        placeholderOption.disabled = true;
+        placeholderOption.selected = true;
+        packageServiceSelect.appendChild(placeholderOption);
+
+        services.forEach((srv, index) => {
+          const option = document.createElement("option");
+          option.value = String(index);
+          option.textContent = `${srv.label} — ${srv.pricePer1000} EGP`;
+          packageServiceSelect.appendChild(option);
+        });
+
+        packageSelectGroup.classList.add("visible");
+        prepareModalBase("Select your service", 0, platform, false);
+      }
+
+      function handlePackageServiceChange() {
+        const services =
+          PACKAGE_SERVICES[currentPlatform] || PACKAGE_SERVICES.tiktok;
+        const rawVal = packageServiceSelect.value;
+        if (rawVal === "") {
+          isServiceSelected = false;
+          currentPricePer1000 = 0;
+          currentServiceName = "Select your service";
+          serviceTitleEl.textContent = currentServiceName;
+          updateEstimatedTotal();
+          return;
+        }
+
+        const selectedIndex = Number(rawVal);
+        const chosen = services[selectedIndex];
+        if (!chosen) return;
+
+        isServiceSelected = true;
+        currentServiceName = chosen.name;
+        currentPricePer1000 = chosen.pricePer1000;
+        serviceTitleEl.textContent = currentServiceName;
+        clearServiceError();
+        updateEstimatedTotal();
+      }
+
+      function closeOrderModal() {
+        modal.classList.remove("active");
+        isPackageSelectorMode = false;
+        packageSelectGroup.classList.remove("visible");
+      }
+
+      function closeModalOnBackdrop(e) {
+        if (e.target === modal) closeOrderModal();
+      }
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && modal.classList.contains("active")) {
+          closeOrderModal();
+        }
+      });
+
+      function clearUrlError() {
+        urlInput.classList.remove("input-error");
+        urlErrorMsg.classList.remove("visible");
+      }
+
+      function showUrlError() {
+        urlErrorMsg.textContent = getPlatformErrorMessage(currentPlatform);
+        urlInput.classList.add("input-error");
+        urlErrorMsg.classList.add("visible");
+      }
+
+      function isValidPlatformUrl(rawUrl, platform) {
+        const cleaned = rawUrl.trim();
+        if (!cleaned) return false;
+
+        if (platform === "tiktok") {
+          return /^(https?:\/\/)?(www\.|m\.|vm\.|vt\.)?tiktok\.com\/.+/i.test(
+            cleaned,
+          );
+        }
+
+        if (platform === "instagram") {
+          return /^(https?:\/\/)?(www\.|m\.)?instagram\.com\/.+/i.test(cleaned);
+        }
+
+        return false;
+      }
+
+      function handleUrlChange() {
+        const val = urlInput.value.trim();
+        if (!val) {
+          clearUrlError();
+          return;
+        }
+        if (!isValidPlatformUrl(val, currentPlatform)) {
+          showUrlError();
+        } else {
+          clearUrlError();
+        }
+      }
+
+      function clearQtyError() {
+        quantityInput.classList.remove("input-error");
+        qtyErrorMsg.classList.remove("visible");
+      }
+
+      function showQtyError() {
+        quantityInput.classList.add("input-error");
+        qtyErrorMsg.classList.add("visible");
+      }
+
+      function handleQuantityChange() {
+        const rawVal = quantityInput.value.trim();
+        const qty = Number(rawVal);
+
+        if (rawVal === "" || isNaN(qty) || qty < MIN_QTY) {
+          showQtyError();
+          estimatedTotalEl.textContent = "0.00 EGP";
+          return;
+        }
+
+        clearQtyError();
+        updateEstimatedTotal();
+      }
+
+      function updateEstimatedTotal() {
+        const qty = Number(quantityInput.value);
+        if (!isServiceSelected || isNaN(qty) || qty < MIN_QTY) {
+          estimatedTotalEl.textContent = "0.00 EGP";
+          return;
+        }
+        const total = (qty / 1000) * currentPricePer1000;
+        estimatedTotalEl.textContent = `${total.toFixed(2)} EGP`;
+      }
+
+      function validateFormInputs() {
+        const urlVal = urlInput.value.trim();
+        const rawQty = quantityInput.value.trim();
+        const qty = Number(rawQty);
+
+        let hasError = false;
+
+        if (isPackageSelectorMode && !isServiceSelected) {
+          showServiceError();
+          hasError = true;
+        } else {
+          clearServiceError();
+        }
+
+        if (!isValidPlatformUrl(urlVal, currentPlatform)) {
+          showUrlError();
+          hasError = true;
+        } else {
+          clearUrlError();
+        }
+
+        if (rawQty === "" || isNaN(qty) || qty < MIN_QTY) {
+          showQtyError();
+          hasError = true;
+        } else {
+          clearQtyError();
+        }
+
+        if (hasError) return null;
+
+        return {
+          urlVal,
+          qty,
+          total: estimatedTotalEl.textContent,
+        };
+      }
+
+      function buildInvoiceMessage(orderData) {
+        return [
+          "⍟ 𝐄𝐘𝐚𝐝 𝐀𝐠𝐞𝐧𝐜𝐲 ⍟",
+          "",
+          `★ 𝗦𝗲𝗿𝘃𝗶𝗰𝗲: ${currentServiceName}`,
+          `★ 𝗕𝗮𝘀𝗲 𝗣𝗿𝗶𝗰𝗲 (𝟭,𝟬𝟬𝟬): ${currentPricePer1000} EGP`,
+          `★ 𝗤𝘂𝗮𝗻𝘁𝗶𝘁𝘆: ${orderData.qty}`,
+          `★ 𝗘𝘀𝘁𝗶𝗺𝗮𝘁𝗲𝗱 𝗧𝗼𝘁𝗮𝗹: ${orderData.total}`,
+          `★ 𝗟𝗶𝗻𝗸: ${orderData.urlVal}`,
+        ].join("\n");
+      }
+
+      function copyInvoiceDetails() {
+        const orderData = validateFormInputs();
+        if (!orderData) return;
+
+        const invoiceMessage = buildInvoiceMessage(orderData);
+        navigator.clipboard.writeText(invoiceMessage).then(() => {
+          copyFeedbackEl.classList.add("visible");
+          clearTimeout(copyTimeout);
+          copyTimeout = setTimeout(() => {
+            copyFeedbackEl.classList.remove("visible");
+          }, 3000);
+        });
+      }
+
+      function submitOrder(e) {
+        e.preventDefault();
+
+        const orderData = validateFormInputs();
+        if (!orderData) return;
+
+        const agencyWhatsAppNumber = "201227331603";
+        const invoiceMessage = buildInvoiceMessage(orderData);
+        const encodedMsg = encodeURIComponent(invoiceMessage);
+
+        window.open(
+          `https://wa.me/${agencyWhatsAppNumber}?text=${encodedMsg}`,
+          "_blank",
+        );
+        closeOrderModal();
+      }
+    </script>
+  </body>
+</html>
